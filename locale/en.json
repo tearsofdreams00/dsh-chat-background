@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Chat background",
+    "description": "Adds a custom image background to the conversation area. Open Settings and choose Chat background (or open this plugin's row in Plugins), then upload a PNG, JPEG, WebP, GIF, or AVIF up to 20 MB or paste an http(s) image link. Adjust fill mode, image opacity, dimming, and blur; changes apply at once and are saved in this profile. Uploaded files are stored in the profile configuration; files over 600 KB are re-encoded, images over 1920 px are scaled down, and smaller files are kept as they are. A linked image is loaded from its URL each time. The background appears only behind conversations, not in the sidebar or header, and shows in every chat while enabled. Turning Show background off hides it without removing the image; replacing the image or link keeps that switch as it was. The page is read-only when the profile rejects configuration writes."
+  }
+}
